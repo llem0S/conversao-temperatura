@@ -1,10 +1,5 @@
 # IMAGEM BASE
-FROM ubuntu
-# INSTALAÇÃO DO NODE
-RUN apt update && \
-    apt install curl --yes && \
-    curl -fsSL https://deb.nodesource.com/setup_20.x | bash - && \
-    apt-get install -y nsolid
+FROM node:20.19.5-alpine3.22
 # CRIAÇÃO DO DIRETÓRIO DE TRABALHO
 WORKDIR /app
 # COPIA DOS ARQUIVOS DO /src PARA /app
